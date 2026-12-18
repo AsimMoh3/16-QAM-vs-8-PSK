@@ -9,6 +9,6 @@ This helped clarifying the effect of SNR on the output of the transmitted signal
 In the report you will see our Conclusions and opinions regarding the Trade off of power and bandwidth,  
 also I've uploaded the Sound files  
 and Matlab code Files  
-This project was done by:  
+This Research was done by:  
 Asim Aloraini  
 Mutaz Almjmaj
